@@ -1,0 +1,39 @@
+
+<section class="py-20 bg-gray-100 animate-fade-in delay-1">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-8" data-aos="fade-up">Our Products</h2>
+
+    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10" data-aos="fade-up" data-aos-delay="100">Fresh, premium mushrooms cultivated with care. Choose from our popular varieties below — pricing shown per kg. For bulk or recurring supply, contact us for tailored quotes.</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" data-aos="fade-up" data-aos-delay="200">
+      <ng-container *ngFor="let p of products">
+        <div class="bg-white rounded-lg shadow-md overflow-hidden group transition-transform duration-200 ease-out transform hover:-translate-y-2 hover:shadow-xl focus:outline-none focus:ring-2 focus:ring-primary">
+          <img [src]="p.image" [alt]="p.name" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105">
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">{{p.name}}</h3>
+            <p class="text-gray-600 mt-2 text-sm">{{p.desc}}</p>
+            <div class="mt-4 flex items-center justify-between">
+              <div class="text-lg font-bold">₹{{p.price}} / kg</div>
+              <div class="flex items-center gap-2">
+                <button (click)="addToCart(p)" class="inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-full hover:scale-105 transition" aria-label="Add {{p.name}} to cart">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span class="text-sm font-semibold">Add to Cart</span>
+                </button>
+
+                <a [href]="waLink(p)" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 bg-green-600 text-white rounded-full hover:scale-105 transition" aria-label="Order {{p.name}} on WhatsApp">
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+                    <path d="M20.52 3.48A11.92 11.92 0 0 0 12 0C5.373 0 .01 5.373.01 12 0 14.127.49 16.157 1.42 17.98L0 24l6.22-1.6A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12 0-1.91-.46-3.705-1.48-5.22z" fill="#25D366"/>
+                    <path d="M17.52 14.26c-.3-.15-1.78-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.78.97-.96 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.41-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.62.13-.13.3-.34.45-.5.15-.17.2-.3.3-.5.1-.2 0-.38-.02-.53-.02-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.53.07-.81.37-.28.3-1.08 1.05-1.08 2.56 0 1.5 1.11 2.95 1.26 3.16.15.2 2.17 3.3 5.26 4.63 3.09 1.33 3.09.89 3.65.83.56-.06 1.78-.72 2.03-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.18-.57-.33z" fill="#fff"/>
+                  </svg>
+                  <span class="text-sm font-semibold">Order</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </ng-container>
+    </div>
+
+    <p class="text-center text-sm text-gray-500 mt-8">For larger orders or recurring supply, <a routerLink="/contact" class="underline">contact our team</a> for custom pricing and delivery schedules.</p>
+  </div>
+</section>

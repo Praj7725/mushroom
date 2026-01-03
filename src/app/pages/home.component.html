@@ -1,0 +1,99 @@
+
+<section class="relative h-screen overflow-hidden">
+  <video
+  autoplay
+  muted
+  loop
+  playsinline
+  preload="auto"
+  poster="assets/images/mushroom1.jpg"
+  class="absolute inset-0 w-full h-full object-cover"
+  onloadedmetadata="this.play()"
+>
+  <source src="./assets/videos/farm.mp4" type="video/mp4" />
+</video>
+
+  <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+  <div class="relative z-10 flex flex-col items-center justify-center h-full text-white text-center px-6">
+    <img src="assets/images/logo.png" class="h-24 mb-6 animate-fade-in delay-1" alt="GreenGrow logo">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-6 animate-slide-up delay-2">Fresh Organic Mushrooms</h1>
+    <p class="text-xl mb-10 max-w-2xl animate-slide-up delay-3">Farm Grown • Chemical Free • Delivered Fresh</p>
+    <a routerLink="/products" class="bg-primary px-10 py-4 rounded-full font-bold hover:scale-110 transition animate-fade-in delay-4">Explore Products</a>
+  </div>
+</section>
+<!-- Introduction -->
+<section class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center md:text-left grid md:grid-cols-2 gap-8 items-center">
+    <div class="animate-slide-up delay-1" data-aos="fade-right">
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Premium Mushrooms, Grown with Care</h2>
+      <p class="text-gray-700 mb-4">GreenGrow cultivates high-quality, chemical-free mushrooms for chefs, retailers, and conscious consumers. We use controlled-environment farming and experienced techniques to deliver consistent flavour, texture, and freshness every harvest.</p>
+      <p class="text-gray-700">Whether you need regular wholesale supply or small batches for retail, our team ensures timely delivery and responsive support.</p>
+    </div>
+
+    <div class="mx-auto md:mx-0 animate-fade-in delay-2" data-aos="fade-left">
+      <img src="assets/images/mushroom1.jpg" alt="Basket of fresh mushrooms" class="w-full max-w-sm rounded-lg shadow-lg object-cover">
+    </div>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h3 class="text-2xl font-bold mb-6">Our key benefits</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-lg shadow-sm animate-slide-up delay-1" data-aos="fade-up">
+        <div class="text-4xl">🌱</div>
+        <h4 class="font-semibold mt-3">Organic</h4>
+        <p class="text-gray-600 mt-2 text-sm">No synthetic pesticides or growth hormones — just natural, sustainable growing practices.</p>
+      </div>
+
+      <div class="p-6 bg-white rounded-lg shadow-sm animate-slide-up delay-2" data-aos="fade-up" data-aos-delay="100">
+        <div class="text-4xl">🧼</div>
+        <h4 class="font-semibold mt-3">Hygienic</h4>
+        <p class="text-gray-600 mt-2 text-sm">Clean rooms, filtered air, and routine testing ensure safety and traceability for every batch.</p>
+      </div>
+
+      <div class="p-6 bg-white rounded-lg shadow-sm animate-slide-up delay-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-4xl">❄️</div>
+        <h4 class="font-semibold mt-3">Fresh supply</h4>
+        <p class="text-gray-600 mt-2 text-sm">Small-batch harvesting and chilled logistics keep mushrooms fresh from farm to kitchen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Who we are (kept concise) -->
+<section class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+    <div class="animate-slide-up delay-1" data-aos="fade-right">
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Who we are</h2>
+      <p class="text-gray-700 mb-4">GreenGrow is a family-owned mushroom farm combining traditional cultivation with modern controls to produce consistent, premium mushrooms. We focus on transparency, quality, and long-term relationships with our partners.</p>
+      <a routerLink="/products" class="inline-block bg-primary text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 animate-fade-in delay-2">View products</a>
+    </div>
+
+    <div class="animate-fade-in delay-3" data-aos="fade-left">
+      <h3 class="text-xl font-semibold mb-2">Farming quality & hygiene</h3>
+      <p class="text-gray-700 mb-4">Strict sanitation, monitored climate control, and documented handling mean you receive safe, traceable mushrooms every time.</p>
+
+      <h3 class="text-xl font-semibold mb-2">Why customers trust us</h3>
+      <p class="text-gray-700">Fast chilled delivery, batch traceability, and responsive service make GreenGrow a reliable partner for chefs and stores.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WhatsApp CTA -->
+<section class="py-12 bg-gradient-to-r from-primary to-accent text-white">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h3 class="text-2xl font-extrabold mb-4">Ready to order or request a sample?</h3>
+    <p class="mb-6">Message us on WhatsApp for quick quotes, availability, and sample requests — we'll get back within one business day.</p>
+    <!-- Replace 1234567890 with your full international number (no + or dashes) -->
+    <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-3 bg-white text-primary font-semibold px-6 py-3 rounded-full shadow hover:scale-105 transition">
+      <svg class="h-6 w-6 text-green-600" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+        <path d="M20.52 3.48A11.92 11.92 0 0 0 12 0C5.373 0 .01 5.373.01 12 0 14.127.49 16.157 1.42 17.98L0 24l6.22-1.6A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12 0-1.91-.46-3.705-1.48-5.22z" fill="#25D366"/>
+        <path d="M17.52 14.26c-.3-.15-1.78-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.78.97-.96 1.17-.17.2-.34.22-.64.07-.3-.15-1.27-.47-2.41-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.62.13-.13.3-.34.45-.5.15-.17.2-.3.3-.5.1-.2 0-.38-.02-.53-.02-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.53.07-.81.37-.28.3-1.08 1.05-1.08 2.56 0 1.5 1.11 2.95 1.26 3.16.15.2 2.17 3.3 5.26 4.63 3.09 1.33 3.09.89 3.65.83.56-.06 1.78-.72 2.03-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.18-.57-.33z" fill="#fff"/>
+      </svg>
+      <span>Chat on WhatsApp</span>
+    </a>
+    <p class="mt-4 text-sm opacity-90">Or <a routerLink="/contact" class="underline font-semibold">visit our contact page</a> for more options.</p>
+  </div>
+</section>

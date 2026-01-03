@@ -1,0 +1,84 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "aos/dist/aos.css";
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Poppins', sans-serif; }
+@keyframes slide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-slide { animation: slide 25s linear infinite; }
+
+/* UI polish: subtle hover effects, smooth transitions, and better spacing on mobile */
+/* Smooth default transitions for interactive elements */
+:where(a, button) {
+  transition: transform .18s ease, box-shadow .18s ease, opacity .18s ease;
+}
+
+/* Floating buttons, pill CTAs and rounded controls */
+a[class*="rounded-full"], button[class*="rounded-full"] {
+  will-change: transform, box-shadow;
+}
+a[class*="rounded-full"]:hover, button[class*="rounded-full"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(10,20,40,0.06);
+}
+
+/* Card lift on hover for any element using Tailwind's common card classes */
+.bg-white.rounded-lg.shadow-md {
+  transition: transform .22s cubic-bezier(.2,.9,.2,1), box-shadow .22s ease;
+}
+.bg-white.rounded-lg.shadow-md:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(10,20,40,0.08);
+}
+
+/* Images: slight zoom on hover to feel responsive */
+img {
+  transition: transform .28s ease, filter .28s ease;
+}
+img:hover {
+  transform: scale(1.02);
+}
+
+/* Focus-visible for keyboard users */
+:where(a, button):focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(59,130,246,0.12);
+  border-radius: .5rem;
+}
+
+/* Improve spacing for narrow screens */
+@media (max-width: 640px) {
+  section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  .max-w-6xl { padding-left: 1rem; padding-right: 1rem; }
+  h1, h2, h3 { line-height: 1.08; }
+  .px-6 { padding-left: 1rem; padding-right: 1rem; }
+}
+
+/* Light entrance animations (mobile-friendly) */
+@keyframes gg-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes gg-slide-up { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+
+.animate-fade-in {
+  animation: gg-fade-in .45s ease both;
+}
+.animate-slide-up {
+  animation: gg-slide-up .46s cubic-bezier(.2,.9,.3,1) both;
+}
+
+/* Small utility delay classes to stagger entrance */
+.delay-0 { animation-delay: 0s; }
+.delay-1 { animation-delay: .08s; }
+.delay-2 { animation-delay: .16s; }
+.delay-3 { animation-delay: .24s; }
+.delay-4 { animation-delay: .32s; }
+
+/* Respect user's reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in, .animate-slide-up, :where(a, button) { animation: none !important; transition: none !important; }
+}
